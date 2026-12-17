@@ -1,0 +1,6 @@
+reports/
+*.csv
+*.html
+!sample/Assessment.html
+*.log
+.env
