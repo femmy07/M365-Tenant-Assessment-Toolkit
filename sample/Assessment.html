@@ -1,0 +1,132 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Microsoft 365 tenant assessment</title>
+<style>body{font:16px/1.5 system-ui;color:#16334d;background:#eff5f7;margin:4%}header{background:#10334b;color:white;padding:2rem;border-top:6px solid #2fc4b3}h1{line-height:1.15}h2{margin-top:2em}div{overflow:auto}table{border-collapse:collapse;width:100%;background:white;font-size:14px}td,th{text-align:left;padding:12px;border-bottom:1px solid #d9e3eb}th{background:#155965;color:white}tr:nth-child(even){background:#f7fafb}strong{color:#00665d} @media print{body{margin:0}table{font-size:9px}td,th{padding:3px;overflow-wrap:anywhere}div{overflow:visible}}</style>
+<header>OFFLINE / sample or supplied snapshot<h1>Microsoft 365 tenant assessment</h1>2026-12-17 04:29:17Z &middot; All datasets loaded</header>
+<p><strong>4 users</strong> &nbsp; Enabled accounts with MFA unregistered: 1 &nbsp; Unknown MFA status among enabled accounts: 1</p>
+<p>Registration does not establish enforcement. Unknown means no usable registration result. Review flags require context before action.</p>
+<h2>Coverage</h2>
+<div><table><thead><tr>
+<th>Dataset</th>
+<th>Status</th>
+<th>Rows</th>
+</tr></thead><tbody>
+<tr>
+<td>users</td>
+<td>Loaded</td>
+<td>4</td>
+</tr>
+<tr>
+<td>skus</td>
+<td>Loaded</td>
+<td>1</td>
+</tr>
+<tr>
+<td>mfa</td>
+<td>Loaded</td>
+<td>2</td>
+</tr>
+<tr>
+<td>definitions</td>
+<td>Loaded</td>
+<td>2</td>
+</tr>
+<tr>
+<td>roles</td>
+<td>Loaded</td>
+<td>2</td>
+</tr>
+</tbody></table></div>
+<h2>Users</h2>
+<div><table><thead><tr>
+<th>Name</th>
+<th>UPN</th>
+<th>Type</th>
+<th>Enabled</th>
+<th>MFARegistered</th>
+<th>DirectRole</th>
+<th>Licences</th>
+<th>Review</th>
+</tr></thead><tbody>
+<tr>
+<td>Alex Demo</td>
+<td>alex@example.invalid</td>
+<td>Member</td>
+<td>True</td>
+<td>No</td>
+<td>Yes</td>
+<td>O365_BUSINESS_PREMIUM</td>
+<td>Priority - role holder without registered MFA</td>
+</tr>
+<tr>
+<td>Kim Demo</td>
+<td>kim@example.invalid</td>
+<td>Member</td>
+<td>True</td>
+<td>Yes</td>
+<td>No</td>
+<td>None</td>
+<td>Check licence need</td>
+</tr>
+<tr>
+<td>Sam Demo</td>
+<td>sam@example.invalid</td>
+<td>Member</td>
+<td>False</td>
+<td>Unknown</td>
+<td>No</td>
+<td>O365_BUSINESS_PREMIUM</td>
+<td>Disabled with licence</td>
+</tr>
+<tr>
+<td>Lee Guest</td>
+<td>lee@example.invalid</td>
+<td>Guest</td>
+<td>True</td>
+<td>Unknown</td>
+<td>No</td>
+<td>None</td>
+<td>Verify MFA status</td>
+</tr>
+</tbody></table></div>
+<p>Balance is enabled units minus consumed units. Confirm subscription terms before reallocating licences.</p>
+<h2>Licences</h2>
+<div><table><thead><tr>
+<th>SKU</th>
+<th>Status</th>
+<th>Enabled</th>
+<th>Consumed</th>
+<th>Balance</th>
+</tr></thead><tbody>
+<tr>
+<td>O365_BUSINESS_PREMIUM</td>
+<td>Enabled</td>
+<td>5</td>
+<td>2</td>
+<td>3</td>
+</tr>
+</tbody></table></div>
+<p>Direct directory assignments only. Group members and eligible PIM assignments are outside scope. Unresolved principals may include groups or applications.</p>
+<h2>Roles</h2>
+<div><table><thead><tr>
+<th>Role</th>
+<th>Principal</th>
+<th>PrincipalId</th>
+<th>DirectoryScope</th>
+<th>AppScope</th>
+</tr></thead><tbody>
+<tr>
+<td>Global Administrator</td>
+<td>alex@example.invalid</td>
+<td>1</td>
+<td>/</td>
+<td></td>
+</tr>
+<tr>
+<td>Reports Reader</td>
+<td>Unresolved principal</td>
+<td>g1</td>
+<td>/</td>
+<td></td>
+</tr>
+</tbody></table></div>
+</html>

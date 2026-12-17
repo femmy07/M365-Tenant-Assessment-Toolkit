@@ -1,0 +1,12 @@
+{
+ "users":[
+ {"id":"1","displayName":"Alex Demo","userPrincipalName":"alex@example.invalid","accountEnabled":true,"userType":"Member","assignedLicenses":[{"skuId":"s1"}]},
+ {"id":"2","displayName":"Kim Demo","userPrincipalName":"kim@example.invalid","accountEnabled":true,"userType":"Member","assignedLicenses":[]},
+ {"id":"3","displayName":"Sam Demo","userPrincipalName":"sam@example.invalid","accountEnabled":false,"userType":"Member","assignedLicenses":[{"skuId":"s1"}]},
+ {"id":"4","displayName":"Lee Guest","userPrincipalName":"lee@example.invalid","accountEnabled":true,"userType":"Guest","assignedLicenses":[]}
+ ],
+ "skus":[{"skuId":"s1","skuPartNumber":"O365_BUSINESS_PREMIUM","consumedUnits":2,"prepaidUnits":{"enabled":5},"capabilityStatus":"Enabled"}],
+ "mfa":[{"id":"1","isMfaRegistered":false},{"id":"2","isMfaRegistered":true}],
+ "definitions":[{"id":"r1","displayName":"Global Administrator"},{"id":"r2","displayName":"Reports Reader"}],
+ "roles":[{"principalId":"1","roleDefinitionId":"r1","directoryScopeId":"/"},{"principalId":"g1","roleDefinitionId":"r2","directoryScopeId":"/"}]
+}
